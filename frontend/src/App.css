@@ -1,0 +1,183 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0b1020;
+  color: #e8edf8;
+  font-family: Inter, Arial, sans-serif;
+}
+
+.app {
+  max-width: 1200px;
+  margin: auto;
+  padding: 28px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 22px;
+  background: #151d31;
+  border: 1px solid #26334c;
+  border-radius: 14px;
+}
+
+.brand {
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.brand span {
+  color: #9c7bff;
+}
+
+.status, .eyebrow {
+  color: #63d9b0;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+}
+
+.intro {
+  padding: 42px 4px 28px;
+}
+
+.intro h1 {
+  font-size: 36px;
+  margin: 10px 0;
+}
+
+.intro p {
+  color: #98a6c0;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.panel {
+  background: #151d31;
+  border: 1px solid #293750;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 22px;
+}
+
+.panel h2 {
+  margin-top: 0;
+  font-size: 20px;
+}
+
+label {
+  display: block;
+  margin: 18px 0 8px;
+  color: #aebbd2;
+  font-size: 13px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 13px;
+  border-radius: 9px;
+  border: 1px solid #34435f;
+  background: #0d1527;
+  color: white;
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  border: 0;
+  border-radius: 9px;
+  padding: 14px 18px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 18px;
+}
+
+button:disabled {
+  opacity: .6;
+  cursor: wait;
+}
+
+.primary {
+  width: 100%;
+  color: white;
+  background: #7957ed;
+}
+
+.secondary {
+  color: white;
+  background: #167e68;
+}
+
+.result pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: #d7e1f5;
+  line-height: 1.7;
+  font-family: inherit;
+}
+
+.muted {
+  color: #8795ae;
+  line-height: 1.6;
+}
+
+.memory {
+  border-top: 1px solid #34435f;
+  margin-top: 28px;
+  padding-top: 16px;
+}
+
+.memory h3 {
+  color: #b69cff;
+  font-size: 15px;
+}
+
+.memory-item {
+  background: #0d1527;
+  border-left: 3px solid #8c6aff;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.feedback {
+  margin-top: 4px;
+}
+
+.error {
+  color: #ff8585;
+  background: #351b2a;
+  padding: 14px;
+  border-radius: 8px;
+}
+
+footer {
+  text-align: center;
+  color: #75839d;
+  font-size: 12px;
+  padding: 25px 0;
+}
+
+@media (max-width: 750px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .app {
+    padding: 15px;
+  }
+
+  .intro h1 {
+    font-size: 28px;
+  }
+}
